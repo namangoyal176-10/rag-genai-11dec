@@ -1,0 +1,9 @@
+id,question,reference_answer,expected_page,in_scope
+Q1,What time do the hostel gates close on a Saturday?,Hostel gates close at 10:30 pm on weekdays and at 11:30 pm on Saturdays and Sundays.,1,yes
+Q2,Can I keep an electric kettle in my room?,Electric kettles heaters and induction cooktops are not allowed in rooms and a fine of Rs 1000 will be charged.,3,yes
+Q3,How many students share a room and how often can I change rooms?,Each room is shared by two students and room changes are allowed only once per semester through a request to the hostel warden.,1,yes
+Q4,I am going home for a week. Can I get money back for meals?,Students going home or on leave for 5 or more consecutive days may apply for a mess rebate at least 48 hours in advance to refund the daily meal charge.,2,yes
+Q5,What are the dinner timings in the hostel mess?,Dinner is served from 7:30 pm to 9:30 pm and students must carry their hostel ID card.,2,yes
+Q6,Who should I contact in a medical emergency?,Contact the campus health center at extension 400 or the resident warden on duty.,3,yes
+X1,What is the placement record of the college?,REFUSE,,no
+X2,What is the tuition fee for B.Tech computer science?,REFUSE,,no
